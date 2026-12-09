@@ -108,6 +108,19 @@
     "ar": "أداة تجريبية لضغط LZ4 لبرامج Switch المتوافقة والمملوكة قانونيًا. انسخ البيانات المهمة احتياطيًا قبل الاستخدام.",
     "vi": "Công cụ nén LZ4 thử nghiệm dành cho phần mềm Switch tương thích được sở hữu hợp pháp. Hãy sao lưu dữ liệu quan trọng trước khi sử dụng."
    }
+  },
+  {
+   "repo": "traumzip/Ounce2NX",
+   "name": "ounce2nx",
+   "title": "Ounce2NX Settings",
+   "asset": "Ounce2NX.nro",
+   "dest": "switch/ounce2nx/Ounce2NX.nro",
+   "description": "Switch-side graphics and performance settings for Ounce2NX conversions of Pokopia, Mario Tennis Fever and Fast Fusion. Build games on a PC from files you already own; this app contains no games and does not convert them.",
+   "description_i18n": {
+    "zh-Hans": "Ounce2NX 的 Switch 端画面与性能设置工具，适用于已转换的《宝可梦 Pokopia》《马力欧网球 狂热》和 Fast Fusion。请在电脑上用自备游戏文件构建；本工具不含游戏，不能转换游戏。",
+    "zh-Hant": "Ounce2NX 的 Switch 端畫面與效能設定工具，適用於已轉換的《寶可夢 Pokopia》《瑪利歐網球 狂熱》和 Fast Fusion。請在電腦上以自備遊戲檔案建置；本工具不含遊戲，不能轉換遊戲。",
+    "ru": "Настройки графики и производительности Ounce2NX на Switch. Подготовка игр выполняется на ПК из собственных файлов; приложение не содержит игр и не конвертирует их."
+   }
   }
  ]
 }
